@@ -80,7 +80,6 @@ export function WelcomeDialog({ open, onOpenChange, onLoadDemo }: WelcomeDialogP
 
           <div className="flex flex-wrap gap-2 justify-center">
             <Badge variant="secondary">CSS3 Animations</Badge>
-            <Badge variant="secondary">FFmpeg.wasm</Badge>
             <Badge variant="secondary">Canvas Rendering</Badge>
           </div>
         </div>

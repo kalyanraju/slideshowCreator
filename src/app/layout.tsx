@@ -14,24 +14,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
+  title: "Slideshow Creator - Create Stunning Slideshow Videos with CSS3 Animations",
+  description: "Create stunning slideshow videos with beautiful CSS3 animations, all in your browser. No software installation required.",
+  keywords: ["slideshow", "video", "css3", "animations"],
+  authors: [{ name: "Kalyan Raju" }],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/favicon.ico",
   },
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Slideshow Creator",
+    description: "Create stunning slideshow videos with beautiful CSS3 animations, all in your browser.",
+    url: "https://luckytoolkit.com/slideshowcreator",
+    siteName: "Lucky Toolkit",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "Slideshow Creator",
+    description: "Create stunning slideshow videos with beautiful CSS3 animations, all in your browser.",
   },
 };
 

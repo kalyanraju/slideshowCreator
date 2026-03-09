@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  output: "export",
+    basePath: "/slideshowcreator",
+
   /* config options here */
   typescript: {
     ignoreBuildErrors: true,
